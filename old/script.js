@@ -228,7 +228,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 revealObserver.observe(card); // Observe new card
             });
             initAntigravity();
-        } catch (error) {
+        } catch {
             container.innerHTML = '<p>Offline mode: Could not fetch GitHub projects.</p>';
         }
     }
